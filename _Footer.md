@@ -1,0 +1,1 @@
+Licensed under the MIT license. View it [here.](https://github.com/ondrejplaysgdbackups-ctrl/helloworld-java/blob/main/LICENSE)
