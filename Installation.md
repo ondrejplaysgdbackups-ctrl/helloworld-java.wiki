@@ -1,0 +1,2 @@
+# Installation
+Download the jar from [this release.](https://github.com/ondrejplaysgdbackups-ctrl/helloworld-java/releases/tag/0.0.1a) Install OpenJDK 21 from Adoptium if not done yet from [here.](https://adoptium.net/temurin/releases?version=21&os=windows&arch=x64) x86 downloads [here.](https://adoptium.net/temurin/releases?version=21&os=windows&arch=x32)
